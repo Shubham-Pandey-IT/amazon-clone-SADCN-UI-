@@ -1,0 +1,103 @@
+export const trendingArticles = [
+  {
+    id: 1,
+    img: "https://assets.aboutamazon.com/dims4/default/b51e598/2147483647/strip/true/crop/1125x1125+438+0/resize/605x605!/quality/90/?url=https%3A%2F%2Famazon-blogs-brightspot.s3.amazonaws.com%2F8e%2F7a%2F6a8095234e82a0628abf18c05f01%2Fstorm-poster-hero.jpg",
+    category: "Entertainment",
+    title: "Hrithik Roshan's HRX Films teams up with Prime Video for thriller series Storm",
+    date: "19 March 2026",
+  },
+  {
+    id: 2,
+    img: "https://assets.aboutamazon.com/dims4/default/d6f5273/2147483647/strip/true/crop/1125x1125+438+0/resize/605x605!/quality/90/?url=https%3A%2F%2Famazon-blogs-brightspot.s3.amazonaws.com%2F7e%2Fd0%2Fb0f4533b4d1c858ff21f46e26617%2Faspirants-s3-poster.jpg",
+    category: "Entertainment",
+    title: "Watch the trailer of Aspirants Season 3 streaming now on Prime Video",
+    date: "13 March 2026",
+  },
+  {
+    id: 3,
+    img: "https://assets.aboutamazon.com/dims4/default/6f82fa3/2147483647/strip/true/crop/1125x1125+438+0/resize/605x605!/quality/90/?url=https%3A%2F%2Famazon-blogs-brightspot.s3.amazonaws.com%2Fdc%2Fd8%2Fa426fb7b43d2aa1960ee04de2df3%2Fcreators-amazon-hero.jpg",
+    category: "Retail",
+    title: "Amazon Influencer Program: How creators in India are turning content into income",
+    date: "10 March 2026",
+  },
+  {
+    id: 4,
+    img: "https://assets.aboutamazon.com/dims4/default/bc9b8cb/2147483647/strip/true/crop/1125x1125+438+0/resize/605x605!/quality/90/?url=https%3A%2F%2Famazon-blogs-brightspot.s3.amazonaws.com%2Fa1%2F22%2F9296252c48638aa6e1cbd94724d7%2Fhow-urban-india-pays-hero.jpg",
+    category: "Amazon Pay",
+    title: "Beyond payments: How Amazon Pay became India's financial companion",
+    date: "9 March 2026",
+  },
+  {
+    id: 5,
+    img: "https://assets.aboutamazon.com/dims4/default/9cf12ff/2147483647/strip/true/crop/1125x1125+438+0/resize/605x605!/quality/90/?url=https%3A%2F%2Famazon-blogs-brightspot.s3.amazonaws.com%2F7b%2Fde%2Ffc0c71bf4e6b8ba324de223ffc20%2Fepl-hero.jpg",
+    category: "Retail",
+    title: "Amazon's Electronics Premier League is back with deals on smartphones & TVs",
+    date: "5 March 2026",
+  },
+  {
+    id: 6,
+    img: "https://assets.aboutamazon.com/dims4/default/4dccd30/2147483647/strip/true/crop/1125x1125+438+0/resize/605x605!/quality/90/?url=https%3A%2F%2Famazon-blogs-brightspot.s3.amazonaws.com%2F4a%2F71%2F71391a2f4f8c9cb85fca25a3630b%2Fwomen-owned-businesses-amazon.jpg",
+    category: "Small Business",
+    title: "9 women-owned small businesses redefining entrepreneurship on Amazon India",
+    date: "4 March 2026",
+  },
+  {
+    id: 7,
+    img: "https://assets.aboutamazon.com/dims4/default/0ef36c5/2147483647/strip/true/crop/1125x1125+438+0/resize/605x605!/quality/90/?url=https%3A%2F%2Famazon-blogs-brightspot.s3.amazonaws.com%2Fa1%2F58%2Fcd80011d4d98bc0356834d13d0f0%2Fhorror-movies-pv.jpg",
+    category: "Entertainment",
+    title: "13 horror movies and series on Prime Video India you need to watch",
+    date: "5 March 2026",
+  },
+  {
+    id: 8,
+    img: "https://assets.aboutamazon.com/dims4/default/7b27e64/2147483647/strip/true/crop/1109x1109+446+0/resize/605x605!/quality/90/?url=https%3A%2F%2Famazon-blogs-brightspot.s3.amazonaws.com%2F4a%2Fdc%2F813345844062bdbf98e1899b2acc%2Fseller-fee.jpg",
+    category: "Small Business",
+    title: "Amazon announces zero referral fees on over 12.5 crore products",
+    date: "2 March 2026",
+  },
+]
+
+export const meetUsArticles = [
+  {
+    id: 1,
+    img: "https://assets.aboutamazon.com/dims4/default/940e57b/2147483647/strip/true/crop/1125x1125+438+0/resize/605x605!/quality/90/?url=https%3A%2F%2Famazon-blogs-brightspot.s3.amazonaws.com%2Ff3%2F50%2F29531052404fb8238601b27c6405%2Fbhuvneshwari-profile-hero.jpg",
+    category: "Operations",
+    title: "From driving school trainer to Amazon truck driver: Bhuvaneshwari's story",
+    date: "5 March 2026",
+  },
+  {
+    id: 2,
+    img: "https://assets.aboutamazon.com/dims4/default/7e16eeb/2147483647/strip/true/crop/1125x1125+438+0/resize/605x605!/quality/90/?url=https%3A%2F%2Famazon-blogs-brightspot.s3.amazonaws.com%2F4b%2F5f%2F7fb4b0384a8d9daad6284d054a7f%2Frethvick-dance-hero.jpg",
+    category: "Workplace",
+    title: "At Amazon, your passions don't compete with your work — they enhance it",
+    date: "27 February 2026",
+  },
+  {
+    id: 3,
+    img: "https://assets.aboutamazon.com/dims4/default/fdb9100/2147483647/strip/true/crop/1125x1125+438+0/resize/605x605!/quality/90/?url=https%3A%2F%2Famazon-blogs-brightspot.s3.amazonaws.com%2F90%2F6e%2Ff7759e8e426faad150720ff14a66%2Fvday-couples-1.jpg",
+    category: "Workplace",
+    title: "Meet the couples building their futures together at Amazon India",
+    date: "14 February 2026",
+  },
+  {
+    id: 4,
+    img: "https://assets.aboutamazon.com/dims4/default/d66c005/2147483647/strip/true/crop/717x717+154+0/resize/605x605!/quality/90/?url=https%3A%2F%2Famazon-blogs-brightspot.s3.amazonaws.com%2F78%2Feb%2F59618c944d3eba1716322ed9d8a6%2Fd527cd99-6fea-404e-bd86-d4346c56b1ba.jpg",
+    category: "Workplace",
+    title: "Meet the woman who's in charge of the Tech Operational Excellence business",
+    date: "15 September 2021",
+  },
+  {
+    id: 5,
+    img: "https://assets.aboutamazon.com/dims4/default/c592104/2147483647/strip/true/crop/1500x1500+750+0/resize/605x605!/quality/90/?url=https%3A%2F%2Famazon-blogs-brightspot.s3.amazonaws.com%2F6f%2F43%2F293dd58749f5b7b9dcdc7e0fd1c2%2Famazon-banner-v3.png",
+    category: "Working at Amazon",
+    title: "Meet the veterans raising the bar at Amazon",
+    date: "24 January 2023",
+  },
+  {
+    id: 6,
+    img: "https://assets.aboutamazon.com/dims4/default/7481f24/2147483647/strip/true/crop/1280x1280+233+0/resize/605x605!/quality/90/?url=https%3A%2F%2Famazon-blogs-brightspot.s3.amazonaws.com%2F16%2F4d%2F26924ab5419bbdc6da263a7db411%2Faws-course.jpg",
+    category: "Workplace",
+    title: "For these women, 'working from home' is opening the doors of opportunity",
+    date: "7 March 2019",
+  },
+]
